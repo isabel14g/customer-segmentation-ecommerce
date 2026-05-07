@@ -9,15 +9,15 @@ Customer segmentation analysis to support business decisions in marketing and re
 project/
 │
 ├── data/
-│ ├── raw/ # Original data
-│ └── processed/ # Cleaned and transformed data
+│ ├── raw/ 
+│ └── processed/ 
 │
 ├── notebooks/
 │ ├── 01_eda.ipynb
 │ └── 02_rfm_segmentation.ipynb
 │
-├── powerbi/ # Dashboard files
-├── reports/ # Visual outputs and images
+├── powerbi/ 
+├── reports/ 
 │
 └── README.md
 
@@ -53,7 +53,7 @@ The project follows these main steps:
 ## Key Insights
 - Most customers are concentrated in the **medium-value segment**
 - A large portion of customers are **one-time buyers**
-- The **high-value segment is small**, indicating low customer loyalty
+- The high-value segment is **relatively small**, suggesting opportunities to improve customer loyalty
 - There is a strong opportunity to improve **retention and recurrence strategies**
 
 ---
@@ -94,6 +94,6 @@ The project follows these main steps:
 
 ## 🚀 Next Steps
 
-- Build interactive dashboard in Power BI
-- Analyze revenue by segment
-- Develop targeted marketing strategies
+- Add customer clustering techniques (K-Means)
+- Create retention-focused marketing recommendations
+- Deploy dashboard to Power BI Service
